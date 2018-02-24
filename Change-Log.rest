@@ -2,7 +2,8 @@
 **Lots of new features in this update**
 Some of which are still WIP & will be enahanced or built on in future releases I wanted to release this now to address some bugs & allow players to get started with the new features!
 
-Few examples of changes/ addtions since the last publich release.
+Few examples of changes/ additions since the last public release.
+
 **New Content:**
 	New Dimension added
 		- Bleak Dimension
