@@ -42,25 +42,30 @@ Few examples of changes/ additions since the last public release.
 - Industrial Shredder - Kills anything that falls into the block above it. 
 	
 ###	World Gen:
-Added Villager Named Engineer with custom trades. Spawns near the new Villager house or randomly when villagers breed.
-Added a villager house for the engineer - Only spawns in newly generated chunks.
+-Added Villager Named Engineer with custom trades. Spawns near the new Villager house or randomly when villagers breed.
+-Added a villager house for the engineer - Only spawns in newly generated chunks.
 ##      Changes
 ###     Machine interaction changes:
-Grader - 
+-Grader
+
 now capable of placing sand.
-Trencher on the tractor:
+-Trencher on the tractor:
+
 now capable of breaking sand.
-Block machine changes
-Screens can now insert directly into adjacent inventories including crates.
-Added recipe to go from steel block back to steel ingot
-Adjusted paver and road roller hit boxes
+##Block machine changes
+
+-Screens can now insert directly into adjacent inventories including crates.
+
+-Added recipe to go from steel block back to steel ingot
+
+-Adjusted paver and road roller hit boxes
 
 ##**Bug Fixes:**
-	Fixed: Crash when machine falls into the void
-	Possible Fix: for corn not getting picked up as a crop for other mods.
-	Fixed: Crash caused by Render of the : distiller , fermeter ect
-	Fixed: Visual position of the paver on the flatbed truck.
-	Fixed: Dupe Bug in Crates
-	Fixed: Possible issue where drilled stone is not updated for other clients in MP worlds
-	Fixed: Running speed is now increased again when running on compressed asphalt
+	-Fixed: Crash when machine falls into the void
+	-Possible Fix: for corn not getting picked up as a crop for other mods.
+	-Fixed: Crash caused by Render of the : distiller , fermeter ect
+	-Fixed: Visual position of the paver on the flatbed truck.
+	-Fixed: Dupe Bug in Crates
+	-Fixed: Possible issue where drilled stone is not updated for other clients in MP worlds
+	-Fixed: Running speed is now increased again when running on compressed asphalt
 
