@@ -14,7 +14,7 @@ Few examples of changes/ additions since the last public release.
 - Hammer - used to perform "Work" in the assembly table
 - Various blueprints were added. to obtain these trade with the Engineer villager for them. Used in the assembly table to make items.
 - Collapsed star - Used to spawn a bleak portal in the bleak portal frame when placed correctly.
-`    Place the frames like this (where F is the bleak portal frame  & A = Air) :
+    Place the frames like this (where F is the bleak portal frame  & A = Air) :
 
     FAF
 
@@ -22,7 +22,7 @@ Few examples of changes/ additions since the last public release.
 
     FAF
 
-    Then right click the ground under the bottom Air block to activate the Portal to the Bleak Dimension.`
+    Then right click the ground under the bottom Air block to activate the Portal to the Bleak Dimension.
 		
 ###	New Armor
 		- Add a crash helmet - Try elytra flying into a wall while wearing it :D
