@@ -25,21 +25,21 @@ Few examples of changes/ additions since the last public release.
     Then right click the ground under the bottom Air block to activate the Portal to the Bleak Dimension.
 		
 ###	New Armor
-		- Add a crash helmet - Try elytra flying into a wall while wearing it :D
+- Add a crash helmet - Try elytra flying into a wall while wearing it :D
 ###	New Blocks
-		- Bleak Stone
-		- Bleak dirt
-		- Various Bleak ores
-		- Bleak crystals
-		- Generator - WIP no gui but useable for now.
-		- Conduit - WIP - Power tansmision system not ready for real use yet. - Will not work in all cases
-		- Battery Bank- WIP - Power tansmision system not ready for real use yet. - Will not work in all cases
-		- Assembly table
-		- Factory (robot arm) Used to autoamte work in the assembly table.
-		- Turbo Furnace - Much faster than vanilla furnance but requires blaze powder as fuel- No other fuel will work. - Smelts stacks at a time.
-			Can be used to smelt bleak stone into Asphalt
-		- Bleak portal block
-		- Industrial Shredder - Kills anything that falls into the block above it. 
+- Bleak Stone
+- Bleak dirt
+- Various Bleak ores
+- Bleak crystals
+- Generator - WIP no gui but useable for now.
+- Conduit - WIP - Power tansmision system not ready for real use yet. - Will not work in all cases
+- Battery Bank- WIP - Power tansmision system not ready for real use yet. - Will not work in all cases
+- Assembly table
+- Factory (robot arm) Used to autoamte work in the assembly table.
+- Turbo Furnace - Much faster than vanilla furnance but requires blaze powder as fuel- No other fuel will work. - Smelts stacks at a time.
+	Can be used to smelt bleak stone into Asphalt
+- Bleak portal block
+- Industrial Shredder - Kills anything that falls into the block above it. 
 	
 ###	World Gen:
 Added Villager Named Engineer with custom trades. Spawns near the new Villager house or randomly when villagers breed.
