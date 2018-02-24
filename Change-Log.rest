@@ -40,7 +40,7 @@ Few examples of changes/ additions since the last public release.
 	World Gen:
 		Added Villager Named Engineer with custom trades. Spawns near the new Villager house or randomly when villagers breed.
 		Added a villager house for the engineer - Only spawns in newly generated chunks.
-**Changes **
+Changes 
 	Machine interaction changes:
 		Grader - 
 			now capable of placing sand.
