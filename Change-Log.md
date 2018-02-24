@@ -1,15 +1,15 @@
-**Sense Build 256:**
-**Lots of new features in this update**
+# **Sense Build 256:**
+# **Lots of new features in this update**
 Some of which are still WIP & will be enahanced or built on in future releases I wanted to release this now to address some bugs & allow players to get started with the new features!
 
 Few examples of changes/ additions since the last public release.
 
-**New Content:**
-	New Dimension added
+## **New Content:**
+###	New Dimension added
 		- Bleak Dimension
-	New Mob added
+###	New Mob added
 		- Exp stalker *AI is WIP & Animations are not started yet.
-	New Items
+###	New Items
 		- Various Ingots & Gems for bleak ores
 		- Hammer - used to perform "Work" in the assembly table
 		- Various blueprints were added. to obtain these trade with the Engineer villager for them. Used in the assembly table to make items.
@@ -20,9 +20,9 @@ Few examples of changes/ additions since the last public release.
 			FAF
 			Then right click the ground under the bottom Air block to activate the Portal to the Bleak Dimension.
 		
-	New Armor
+###	New Armor
 		- Add a crash helmet - Try elytra flying into a wall while wearing it :D
-	New Blocks
+###	New Blocks
 		- Bleak Stone
 		- Bleak dirt
 		- Various Bleak ores
@@ -37,11 +37,11 @@ Few examples of changes/ additions since the last public release.
 		- Bleak portal block
 		- Industrial Shredder - Kills anything that falls into the block above it. 
 	
-	World Gen:
+###	World Gen:
 		Added Villager Named Engineer with custom trades. Spawns near the new Villager house or randomly when villagers breed.
 		Added a villager house for the engineer - Only spawns in newly generated chunks.
-Changes
-Machine interaction changes:
+##Changes
+###Machine interaction changes:
 		Grader - 
 			now capable of placing sand.
 		Trencher on the tractor:
@@ -51,7 +51,7 @@ Machine interaction changes:
 	Added recipie to go from steel block back to steel ingot
     Adjusted paver and road roller hit boxes
 
-**Bug Fixes:**
+##**Bug Fixes:**
 	Fixed: Crash when machine falls into the void
 	Possible Fix: for corn not getting picked up as a crop for other mods.
 	Fixed: Crash caused by Render of the : distiller , fermeter ect
