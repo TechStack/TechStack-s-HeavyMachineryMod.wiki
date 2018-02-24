@@ -48,15 +48,15 @@ Few examples of changes/ additions since the last public release.
 - Added a villager house for the engineer - Only spawns in newly generated chunks.
 ##      Changes
 ###     Machine interaction changes:
-- Grader
+- **Grader**
 
 now capable of placing sand.
 
-- Trencher on the tractor:
+- **Trencher on the tractor**:
 
 now capable of breaking sand.
 
-##Block machine changes
+## Block machine changes
 
 - Screens can now insert directly into adjacent inventories including crates.
 
@@ -64,7 +64,7 @@ now capable of breaking sand.
 
 - Adjusted paver and road roller hit boxes
 
-##**Bug Fixes:**
+## **Bug Fixes:**
 
 - Fixed: Crash when machine falls into the void
 
