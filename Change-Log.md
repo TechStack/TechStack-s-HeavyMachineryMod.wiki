@@ -38,18 +38,18 @@ Few examples of changes/ additions since the last public release.
 		- Industrial Shredder - Kills anything that falls into the block above it. 
 	
 ###	World Gen:
-		Added Villager Named Engineer with custom trades. Spawns near the new Villager house or randomly when villagers breed.
-		Added a villager house for the engineer - Only spawns in newly generated chunks.
+Added Villager Named Engineer with custom trades. Spawns near the new Villager house or randomly when villagers breed.
+Added a villager house for the engineer - Only spawns in newly generated chunks.
 ##Changes
 ###Machine interaction changes:
-		Grader - 
-			now capable of placing sand.
-		Trencher on the tractor:
-			now capable of breaking sand.
-	Block machine changes
-	   Screens can now insert directly into adjacent inventories including crates.
-	Added recipie to go from steel block back to steel ingot
-    Adjusted paver and road roller hit boxes
+Grader - 
+now capable of placing sand.
+Trencher on the tractor:
+now capable of breaking sand.
+Block machine changes
+Screens can now insert directly into adjacent inventories including crates.
+Added recipe to go from steel block back to steel ingot
+Adjusted paver and road roller hit boxes
 
 ##**Bug Fixes:**
 	Fixed: Crash when machine falls into the void
