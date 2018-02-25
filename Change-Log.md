@@ -80,4 +80,4 @@ now capable of breaking sand.
 
 - Fixed: Running speed is now increased again when running on compressed asphalt
 
-
+- Fixed: chopper couldn't fly UP without going of a ledge 
