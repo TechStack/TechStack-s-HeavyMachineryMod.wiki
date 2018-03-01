@@ -46,6 +46,9 @@ Few examples of changes/ additions since the last public release.
 - Added Villager Named Engineer with custom trades. Spawns near the new Villager house or randomly when villagers breed.
 
 - Added a villager house for the engineer - Only spawns in newly generated chunks.
+
+### New Models:
+- Lawnmower has an updated model
 ##      Changes
 ###     Machine interaction changes:
 - **Grader**
